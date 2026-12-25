@@ -1,0 +1,54 @@
+# Build output
+/build/
+/dist/
+/bin/sysmgr-c
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.d
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+coverage/
+
+# CMake and Autotools generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.in
+aclocal.m4
+autom4te.cache/
+config.status
+config.log
+
+# Core dumps
+/core
+/core.*
+core
+core.*
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+\#*\#
+.DS_Store
+Thumbs.db
+
+# Local configuration and environment
+.env
+.env.*
+!.env.example
+*.local
+config.local
